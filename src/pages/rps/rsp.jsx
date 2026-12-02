@@ -25,7 +25,7 @@ const Rsp = () => {
 
     return (
         <>
-            {/* <h2 id="heading">ROCK PAPER SCISSORS</h2> */}
+            <h2 id="heading">ROCK PAPER SCISSORS</h2>
 
             <div className='rsp'>
                 <Namecard Player='You' text={namey} />
