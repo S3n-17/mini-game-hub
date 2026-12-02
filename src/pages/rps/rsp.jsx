@@ -40,7 +40,8 @@ const Rsp = () => {
                 <button onClick={() => playGame('scissors')}>Scissors</button>
             </div>
             <div id='result'>
-                {res(namey, namec)}
+                {namey && namec ? res(namey, namec) : 'Make your move!'}
+
             </div>
         </>
     )

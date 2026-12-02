@@ -54,6 +54,24 @@ body {
     margin: 0;
 }
 
+
+#result {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    min-height: 70px;
+    padding: 15px;
+    background: #161b22;
+    border: 2px solid #22396f;
+    border-radius: 12px;
+    color: #f5c542;
+    font-size: 24px;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+
 @media (max-width: 550px) {
     .rsp {
         gap: 15px;
@@ -66,5 +84,21 @@ body {
     .rsp-btns button {
         padding: 10px 16px;
         font-size: 14px;
+    }
+}
+
+@media (max-width: 550px) {
+    #result {
+        width: 85%;
+        min-height: 60px;
+        padding: 12px;
+        border-radius: 12px;
+    }
+}
+
+@media (max-width: 350px) {
+    #result {
+        width: 90%;
+        font-size: 18px;
     }
 }
